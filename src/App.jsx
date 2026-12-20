@@ -11,7 +11,7 @@ import Footer from "./components/Footer";
 
 import Projects from "./sections/projects/Projects";
 import Technologies from "./sections/tech/Technologies";
-import Services from "./sections/services/services";
+import Services from "./sections/services/Services";
 import WhatsAppFloatingForm from "./components/WhatsAppFloatingForm/WhatsAppFloatingForm";
 import Hero from "./sections/hero/Hero";
 import Contact from "./sections/contact/Contact";
