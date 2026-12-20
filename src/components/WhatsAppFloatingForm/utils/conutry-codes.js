@@ -1,0 +1,15 @@
+export const COUNTRY_CODES = [
+  { label: '🇵🇪 +51', value: '+51' },
+  { label: '🇺🇸 +1', value: '+1' },
+  { label: '🇦🇷 +54', value: '+54' },
+  { label: '🇨🇴 +57', value: '+57' },
+  { label: '🇧🇷 +55', value: '+55' },
+  { label: '🇨🇱 +56', value: '+56' },
+  { label: '🇻🇪 +58', value: '+58' },
+  { label: '🇧🇴 +591', value: '+591' },
+  { label: '🇪🇨 +593', value: '+593' },
+  { label: '🇵🇾 +595', value: '+595' },
+  { label: '🇺🇾 +598', value: '+598' },
+  { label: '🇲🇽 +52', value: '+52' },
+  { label: '🇵🇦 +507', value: '+507' },
+];
