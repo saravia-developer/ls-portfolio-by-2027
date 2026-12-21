@@ -22,11 +22,6 @@ function Projects() {
           <Project key={project.number} project={project} />
         ))}
       </div>
-      <p className="projects-note">
-        <Sparkles size={15} /> Los proyectos se presentan como casos de trabajo.
-        Los enlaces públicos y capturas reales se pueden incorporar cuando estén
-        disponibles.
-      </p>
     </section>
   );
 }

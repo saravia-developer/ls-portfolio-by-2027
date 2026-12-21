@@ -98,9 +98,10 @@ button {
   gap: 27px;
 }
 .nav__link {
-  font-size: 11px;
+  font-size: 13px;
   color: #9aa8bf;
   transition: 0.2s;
+  font-family: "Archivo Narrow", sans-serif;
 }
 .nav__link:hover,
 .nav__link--active {
@@ -1068,6 +1069,62 @@ button {
   color: #586981;
   font: 9px var(--mono);
 }
+
+.footer {
+  position: relative;
+
+  &__back-top {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.04);
+    color: #a0aec0;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    position: fixed;
+    right: 35px;
+    bottom: 120px;
+    z-index: 10;
+
+    transition:
+      background 0.3s ease,
+      color 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease;
+
+    svg {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      background: #3b82f6;
+      border-color: #3b82f6;
+      color: #ffffff;
+
+      transform: translateY(-4px);
+
+      svg {
+        transform: translateY(-2px);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid #3b82f6;
+      outline-offset: 4px;
+    }
+  }
+}
+
 .whatsapp-float {
   position: fixed;
   z-index: 15;
